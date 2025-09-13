@@ -1,0 +1,6 @@
+nltk
+rake-nltk
+transformers
+torch
+PyPDF2
+tk
